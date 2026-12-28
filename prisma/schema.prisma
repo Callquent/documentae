@@ -1,0 +1,24 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Document {
+  id         Int      @id @default(autoincrement())
+  categorie  String
+  type       String
+  titre      String
+  titulaire  String   @default("")
+  numero     String   @default("")
+  expiration String   @default("")
+  notes      String   @default("")
+  fichierNom String?
+  fichierMime String?
+  fichier    Bytes?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}
