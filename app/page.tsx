@@ -71,7 +71,7 @@ export default function Page() {
   return (
     <main>
       <header>
-        <h1><img src="/logo.svg" alt="" width={36} height={36} /> Documentae</h1>
+        <h1><img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/logo.svg`} alt="" width={36} height={36} /> Documentae</h1>
         <input type="search" placeholder="Rechercher un document" value={q} onChange={(e) => setQ(e.target.value)} />
         <button onClick={nouveau}>➕ Ajouter un document</button>
       </header>
