@@ -2,3 +2,8 @@ node_modules
 .next
 .env
 prisma/*.db
+*.tsbuildinfo
+next-env.d.ts
+src/generated/
+data/
+*.db
